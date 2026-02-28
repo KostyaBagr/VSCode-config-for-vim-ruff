@@ -1,0 +1,160 @@
+{
+   "github.copilot.editor.enableAutoCompletions": false, 
+    "files.associations": {
+      "*.tmpl": "html"
+    },
+    "workbench.colorCustomizations": {
+        "editor.background": "#1E1E1E",
+        "editorRuler.foreground": "#544c5041"
+    },
+    "workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-dark",
+    
+    "editor.rulers": [
+      99, 120
+    ],
+    "debug.allowBreakpointsEverywhere": true,
+    "django.snippets.exclude": [
+      
+      "cms",
+      "wagtail"
+    ],
+    "workbench.settings.applyToAllProfiles": [
+      "django.snippets.use"
+    ],
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "html.format.templating": true,
+    
+    "python.analysis.packageIndexDepths": [
+      {
+        "name": "sklearn",
+        "depth": 2
+      },
+      {
+        "name": "matplotlib",
+        "depth": 2
+      },
+      {
+        "name": "scipy",
+        "depth": 2
+      },
+      {
+        "name": "django",
+        "depth": 3
+      },
+      {
+        "name": "flask",
+        "depth": 2
+      },
+      {
+        "name": "fastapi",
+        "depth": 3
+      }
+    ],
+    "git.enableSmartCommit": true,
+    "git.confirmSync": false,
+    "gitlens.advanced.messages": {
+      "suppressCreatePullRequestPrompt": true
+    },
+    
+    "[rust]": {
+      "editor.defaultFormatter": "rust-lang.rust-analyzer"
+    },
+    "files.autoSave": "afterDelay",
+    "[go]": {
+      "editor.defaultFormatter": "golang.go"
+    },
+    "workbench.editorAssociations": {
+      "*.copilotmd": "vscode.markdown.preview.editor",
+      "*.doc": "default",
+      "*.xlsx": "default",
+      "*.xls": "default",
+      "*.java": "default",
+      "*.db": "default",
+      "*.otf": "default",
+      "*.dump": "default",
+      "*.html": "default",
+      "*.pdf": "default",
+      "*.ods": "default"
+    },
+    "editor.unicodeHighlight.nonBasicASCII": false,
+    "terminal.integrated.enableMultiLinePasteWarning": false,
+    "workbench.editor.enablePreview": false,
+    "editor.fontSize": 13,
+    "chat.commandCenter.enabled": false,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.ruff": "explicit",
+      "source.organizeImports.ruff": "explicit"
+    },
+    
+    "editor.cursorStyle": "line-thin",
+    "editor.autoClosingQuotes": "never",
+    "workbench.colorTheme": "Nord Dark Pro Darker",
+    "editor.minimap.enabled": false,  
+    "editor.smoothScrolling": true, 
+
+    "breadcrumbs.enabled": false,
+    "workbench.startupEditor": "none", 
+    "terminal.integrated.cursorBlinking": true,
+    "terminal.integrated.smoothScrolling": true,
+    "ruff.configuration": "pyproject.toml",
+    "ruff.lineLength": 99,
+    "ruff.nativeServer": "on",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "remote.autoForwardPortsSource": "hybrid",
+    "workbench.sideBar.location": "right",
+    "workbench.activityBar.location": "hidden",
+    "workbench.editor.showTabs": "single",
+    "workbench.editor.showIcons": false,
+    "workbench.editor.labelFormat": "medium",
+    "chat.viewSessions.enabled": false,
+
+    "custom-ui-style.stylesheet": {
+      "#status\\.problems": {
+        "visibility": "hidden !important",
+        "display": "none !important"
+      },
+      "#status\\.editor\\.selection": {
+        "visibility": "hidden !important",
+        "display": "none !important"
+      },
+      "#status\\.editor\\.indentation": {
+        "visibility": "hidden !important",
+        "display": "none !important"
+      },
+      "#status\\.editor\\.encoding": {
+        "visibility": "hidden !important",
+        "display": "none !important"
+      },
+      "#status\\.editor\\.mode": {
+        "visibility": "hidden !important",
+        "display": "none !important"
+      },
+      "#status\\.editor\\.eol": {
+        "visibility": "hidden !important",
+        "display": "none !important"
+      },
+      "#status\\.editor\\.forwardedPorts": {
+        "visibility": "hidden !important",
+        "display": "none !important"
+      },
+      "#status\\.forwardedPorts": {
+        "visibility": "hidden !important",
+        "display": "none !important"
+      },
+      "#status\\.languageStatus": {
+        "visibility": "hidden !important",
+        "display": "none !important"
+      },
+       "#status\\.notifications": {
+        "visibility": "hidden !important",
+        "display": "none !important"
+      },
+      "#eamodio\\.gitlens\\.gitlens\\.graph": {
+        "visibility": "hidden !important",
+        "display": "none !important"
+      },
+      "#eamodio\\.gitlens\\.gitlens\\.launchpad": {
+        "visibility": "hidden !important",
+        "display": "none !important"
+      }
+    }
