@@ -1,0 +1,263 @@
+{
+    "http.proxy": "",
+    "http.proxySupport": "off",
+    "files.associations": {
+        "*.tmpl": "html"
+    },
+    
+    "workbench.colorTheme": "Nord Deep",
+    "workbench.iconTheme": "lynx-pro-light",
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": "source.python",
+                "settings": {
+                    "foreground": "#b4d9cbca"
+                }
+            },
+            {
+                "scope": "punctuation.definition.string.begin.python, punctuation.definition.string.end.python",
+                "settings": {
+                    "foreground": "#e8e9e9"
+                }
+            },
+            {
+                "scope": "constant",
+                "settings": {
+                    "foreground": "#57cbe3"
+                }
+            },
+            {
+                "scope": "variable",
+                "settings": {
+                    "foreground": "#6ea791"
+                }
+            },
+            {
+                "scope": "variable.other.readwrite",
+                "settings": {
+                    "foreground": "#b7bdce"
+                }
+            },
+            {
+                "scope": "comment",
+                "settings": {
+                    "foreground": "#7d8282cb",
+                }
+            },
+            {
+                "scope": "support.type.property-name.json.comments",
+                "settings": {
+                    "foreground": "#8fbca3"
+                }
+            },
+            {
+                "scope": "variable.parameter.function-call.python",
+                "settings": {
+                    "foreground": "#ffffffaf",
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "scope": "meta.function-call.generic.python",
+                "settings": {
+                    "foreground": "#88c0d0ee",
+                    "fontStyle": ""
+                }
+            },
+        ]
+    },
+ "workbench.colorCustomizations": {
+        "editorRuler.foreground": "#ffffff27",
+        "editor.background": "#191e1e",
+        "editor.lineHighlightBackground": "#1073cf2d",
+        "editor.lineHighlightBorder": "#9fced11f",
+        "editorBracketPairGuide.background1": "#ffee0080",
+        "editorBracketPairGuide.background2": "#22ff0080",
+        "editorBracketPairGuide.background3": "#01fff258",
+        "editorBracketPairGuide.activeBackground1": "#ffee0080",
+        "editorBracketPairGuide.activeBackground2": "#22ff0080",
+        "editorBracketPairGuide.activeBackground3": "#01fff258"
+    },
+
+
+    "editor.rulers": [
+        99,
+        120
+    ],
+    "debug.allowBreakpointsEverywhere": true,
+    "django.snippets.exclude": [
+        "cms",
+        "wagtail"
+    ],
+    "workbench.settings.applyToAllProfiles": [
+        "django.snippets.use"
+    ],
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "html.format.templating": true,
+
+    "python.analysis.packageIndexDepths": [
+        {
+            "name": "sklearn",
+            "depth": 2
+        },
+        {
+            "name": "matplotlib",
+            "depth": 2
+        },
+        {
+            "name": "scipy",
+            "depth": 2
+        },
+        {
+            "name": "django",
+            "depth": 3
+        },
+        {
+            "name": "flask",
+            "depth": 2
+        },
+        {
+            "name": "fastapi",
+            "depth": 3
+        }
+    ],
+    "git.enableSmartCommit": true,
+    "git.confirmSync": false,
+    "gitlens.advanced.messages": {
+        "suppressCreatePullRequestPrompt": true
+    },
+    "[rust]": {
+        "editor.defaultFormatter": "rust-lang.rust-analyzer"
+    },
+    "files.autoSave": "afterDelay",
+    "[go]": {
+        "editor.defaultFormatter": "golang.go"
+    },
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.doc": "default",
+        "*.xlsx": "default",
+        "*.xls": "default",
+        "*.java": "default",
+        "*.db": "default",
+        "*.otf": "default",
+        "*.dump": "default",
+        "*.html": "default",
+        "*.pdf": "default",
+        "*.ods": "default"
+    },
+    "editor.unicodeHighlight.nonBasicASCII": false,
+    "terminal.integrated.enableMultiLinePasteWarning": false,
+    "workbench.editor.enablePreview": false,
+    "editor.fontSize": 13,
+    "editor.codeActionsOnSave": {
+        "source.fixAll.ruff": "explicit",
+        "source.organizeImports.ruff": "explicit"
+    },
+    "editor.cursorStyle": "line-thin",
+    "editor.autoClosingQuotes": "never",
+    "editor.minimap.enabled": false,
+    "editor.smoothScrolling": true,
+    "breadcrumbs.enabled": false,
+    "workbench.startupEditor": "none",
+    "terminal.integrated.cursorBlinking": true,
+    "terminal.integrated.smoothScrolling": true,
+    "ruff.configuration": "pyproject.toml",
+    "ruff.lineLength": 99,
+    "ruff.nativeServer": "on",
+
+    
+    "vim.easymotion": true,
+    "vim.incsearch": true,
+    "vim.useSystemClipboard": true,
+    "vim.useCtrlKeys": true,
+    "vim.hlsearch": true,
+    "vim.insertModeKeyBindings": [
+        {
+        "before": ["j", "j"],
+        "after": ["<Esc>"]
+        }
+    ],
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {
+        "before": ["<leader>", "d"],
+        "after": ["d", "d"]
+        },
+        {
+        "before": ["<C-n>"],
+        "commands": [":nohl"]
+        },
+        {
+        "before": ["K"],
+        "commands": ["lineBreakInsert"],
+        "silent": true
+        }
+    ],
+    "vim.leader": "<space>",
+    "vim.handleKeys": {
+        "<C-a>": false,
+        "<C-f>": false
+    },
+    // To improve performance
+    "extensions.experimental.affinity": {
+        "vscodevim.vim": 1
+    },
+    "editor.cursorSmoothCaretAnimation": "on",
+    "remote.autoForwardPortsSource": "hybrid",
+    "workbench.activityBar.location": "hidden",
+    "workbench.editor.showTabs": "single",
+    "workbench.editor.showIcons": false,
+    "workbench.editor.labelFormat": "medium",
+    "custom-ui-style.stylesheet": {
+        "#status\\.problems": {
+            "visibility": "hidden !important",
+            "display": "none !important"
+        },
+        "#status\\.editor\\.selection": {
+            "visibility": "hidden !important",
+            "display": "none !important"
+        },
+        "#status\\.editor\\.indentation": {
+            "visibility": "hidden !important",
+            "display": "none !important"
+        },
+        "#status\\.editor\\.encoding": {
+            "visibility": "hidden !important",
+            "display": "none !important"
+        },
+        "#status\\.editor\\.mode": {
+            "visibility": "hidden !important",
+            "display": "none !important"
+        },
+        "#status\\.editor\\.eol": {
+            "visibility": "hidden !important",
+            "display": "none !important"
+        },
+        "#status\\.editor\\.forwardedPorts": {
+            "visibility": "hidden !important",
+            "display": "none !important"
+        },
+        "#status\\.forwardedPorts": {
+            "visibility": "hidden !important",
+            "display": "none !important"
+        },
+        "#status\\.languageStatus": {
+            "visibility": "hidden !important",
+            "display": "none !important"
+        },
+        "#status\\.notifications": {
+            "visibility": "hidden !important",
+            "display": "none !important"
+        },
+        "#eamodio\\.gitlens\\.gitlens\\.graph": {
+            "visibility": "hidden !important",
+            "display": "none !important"
+        },
+        "#eamodio\\.gitlens\\.gitlens\\.launchpad": {
+            "visibility": "hidden !important",
+            "display": "none !important"
+        }
+    },
+
+}
